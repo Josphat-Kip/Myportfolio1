@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My personal portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/1871b24014.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div id="header">
+<div class="container">
+    <nav>
+       <img src="img/joslog.png" class="logo">
+        <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>            
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+            <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+    </nav>
+    <div class="header-text">
+       <p>Junior Developer</p> 
+       <h1>Hello, I'm <span>Josphat</span> <br> Kiplimo from Kenya</h1>
+    </div>
+</div>
+  </div>  
+<!-- ..........About............ -->
+  <div id="about">
+    <div class="container">
+        <div class="row">
+           <div class="about-col-1">
+            <img src="img/3.jpeg">
+           </div>           
+           <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>A mathematics and computer science <br> graduate, passionate developer <br>
+               It is always my motivation challenging <br> myself with codes and codilities <br></p>
+
+                <div class="tab-titles">
+                    <p class=" tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class=" tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class=" tab-links" onclick="opentab('education')">Education</p>
+
+
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Backend Development</span><br>Good at interacting with react libraries in <br>backend development</li>
+                        <li><span>software development</span><br>Constantly upskilling myself in <br> development of softwares</li>
+                        <li><span>Freelancing</span><br>Worked with various companies such as <br> Upwork, fiverr, verbit, Uvocorp as a <br> freelancer.</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2022-2023</span><br>Secretary at Kipkorir Kipkorir & <br> CO advocates</li>
+                        <li><span>2023-2024</span><br>Worked at Limotech solutions company <br> as a support assistant.</li>
+                        <li><span>2024-2025</span><br>I worked at Hill School  in Eldoret <br> as a mathematics and co-curricular <br> activities teacher</li>
+                    </ul>
+                </div>
+                 <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2022-2023</span><br>Certificate of Software Engineering, <br> Moringa School</li>
+                        <li><span>2017-2022</span><br>BSC Mathematics and Computer Science, <br>Taita Taveta University</li>
+                        <li><span>2013-2016</span><br>Kenya Certificate of Secondary Education, <br> Lelmokwo High School</li>
+                    </ul>
+                </div>
+                 
+           </div> 
+
+        </div>
+    </div>
+  </div>
+  <!-- .............Services........... -->
+
+  <div id="services">
+    <div class="container">
+         <h1 class="sub-title">My Services</h1>
+         <div class="services-list">
+          <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>Administrative roles</h2>
+            <p>Having worked at Kipkorir Kipkorir & <br> advocates and also Limotech <br>solutions in administrative positions,<br>this has shaped my skils to lead in <br>
+               technical and also in administratives <br>roles with ease and efficiency</p>
+               <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-crop"></i>
+            <h2>Teaching and tutoring</h2>
+            <p>I have been privileged to work as a mathematics and computer teacher in <br>two schools, Tebeswet preparatory and <br> Hill School Academy, this has greatly <br>shaped my teaching skills and also <br> understand more dynamics in <br> teaching field. </p>
+ <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-brands fa-apple"></i>
+            <h2>freelancing work</h2>
+            <p>With experience stretching to over 6 <br>years as a freelancer,  I have gained maximum skills to tackle both <br> technical and non-technical tasks. <br> I have also built a network with clients <br> from across the globe who have been <br> greatly impressed by my services</p>
+               <a href="#">Learn more</a>
+          </div>
+
+         </div>
+
+
+    </div>
+  </div>
+
+  <!-- ..........portfolio........... -->
+
+  <div id="portfolio">
+<div class="container">
+<h1 class="sub-title">My works</h1>
+<div class="work-list">
+  <div class="work">
+    <img src="img/warehouse.jpeg">
+<div class="layer">
+  <h3>Social media app</h3>
+  <p>this is my first work</p>
+  <a href="#"><i class="fa-solid fa-link"></i></a>
+</div>
+
+  </div>
+   <div class="work">
+    <img src="img/coding.jpeg">
+    <div class="layer">
+  <h3>online trading app</h3>
+  <p>cryptocurrency is where the world currency is</p>
+  <a href="#"><i class="fa-solid fa-link"></i></a>
+</div>
+  </div>
+   <div class="work">
+    <img src="img/11.jpeg">
+    <div class="layer">
+  <h3>Muzik app</h3>
+  <p>this is a music app that plays all kinds of available music </p>
+  <a href="#"><i class="fa-solid fa-link"></i></a>
+</div>
+  </div>
+</div>
+
+<a href="#" class="btn">See more</a>
+</div>
+
+
+  </div>
+
+  <!-- ............contact............ -->
+
+  <div id="contact">
+     <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact me</h1>
+          <p><i class="fa-solid fa-paper-plane"></i>josphatkiplimo247@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i>+254703134427</p>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/share/1Vm7EeKqVa/"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/josphatkiplimo?utm_source=qr&igsh=MWN0ZGlycDl1bjhjcw=="><i class="fa-brands fa-instagram"></i></a>
+            <a href="www.linkedin.com/in/josphatkiplimo"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://x.com/Jose_Kip254?t=6QGhnnTfWeEzqMC3hHb59w&s=09"><i class="fa-brands fa-x-twitter"></i></a>
+
+
+
+          </div>
+          <a href="img/josphat cv.pdf" download class="btn btn2">Download CV</a>
+        </div>
+        <div class="contact-right">
+          <form name="submit-to-google-sheet">
+            <input type="text" name="Name" placeholder="Your Name" required>
+            <input type="text" name="Email" placehol="Your Email" required>
+            <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+          <span id="msg"></span>
+        </div>
+      </div>
+     </div>
+     <div class="copyright">
+      <p>Copyright @ Josphat. Made <i class="fa-solid fa-heart"></i> in 2025</p>
+     </div>
+  </div>
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+      for(tablink of tablinks){
+        tablink.classList.remove ("active-link");
+      }  
+       for(tabcontent of tabcontents){
+        tabcontent.classList.remove ("active-tab");
+      }  
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<script>
+  var sidemenu = document.getElementById("sidemenu");
+
+  function openmenu(){
+    sidemenu.style.right = "0"
+  }
+
+ function closemenu(){
+    sidemenu.style.right = "-200px"
+  }
+
+</script>
+
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzsuwa2ldwfrWVAGrzcjjOmuOguJ_5dUaeIj28P_oCWQuRsCVem49AH2ssnJngWSsDivQ/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response =>{
+        msg.innerHTML="Message sent succesfully!"
+        setTimeout(function(){
+          msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>
